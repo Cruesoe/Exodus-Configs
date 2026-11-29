@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Exodus: Configs</name>
+  <author>Cruesoe</author>
+  <modVersion>261129</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <packageId>cruesoe.exodusconfigs</packageId>
+  <description>Cruesoe's mod settings preset for the Exodus pack. Applies preferred settings to the mods in Exodus.</description>
+  <modDependencies>
+    <li>
+      <packageId>Garethp.ModlistConfigurator</packageId>
+      <displayName>Auto Mod Config (Continued)</displayName>
+      <downloadUrl>https://steamcommunity.com/linkfilter/?url=https://github.com/Garethp/rimworld-modlist-configurator</downloadUrl>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3586136174</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <incompatibleWith>
+    <li>cruesoe.genesismodconfigs</li>
+  </incompatibleWith>
+</ModMetaData>
