@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.MainBar.UIRethemedMainBarSettings">
     <groupsOnHover>True</groupsOnHover>
@@ -71,6 +71,10 @@
               <children />
             </li>
             <li>
+              <key>RitualControl_Rituals</key>
+              <children />
+            </li>
+            <li>
               <key>PE_Education</key>
               <children />
             </li>
@@ -80,6 +84,10 @@
             </li>
             <li>
               <key>ColonySummary_Summary</key>
+              <children />
+            </li>
+            <li>
+              <key>ColonyHistory_Chronicle</key>
               <children />
             </li>
           </children>
@@ -157,6 +165,7 @@
     </layout>
     <hiddenButtons>
       <li>UIRethemedMainBar_Search</li>
+      <li>Rimblings_VoiceEditor</li>
     </hiddenButtons>
     <buttonNames>
       <keys>
@@ -176,12 +185,16 @@
         <li>Group_6</li>
         <li>ColonySummary_Summary</li>
         <li>ColonistSummary_Summary</li>
+        <li>ColonyHistory_Chronicle</li>
+        <li>RitualControl_Rituals</li>
       </keys>
       <values>
         <li>UIRethemedCore/Phosphor/globe-hemisphere-west</li>
         <li>UIRethemedRelationships/MainButtons/users-three</li>
         <li>UIRethemedCore/Phosphor/table</li>
         <li>UIRethemedCore/Phosphor/table</li>
+        <li>UIRethemedCore/Phosphor/book-open</li>
+        <li>UIRethemedCore/Phosphor/hands-praying</li>
       </values>
     </buttonIcons>
     <buttonColours>
