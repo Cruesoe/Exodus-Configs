@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
-  <ModSettings Class="ResearchLevels.ResearchLevelsSettings">
+  <ModSettings Class="ResearchUnified.ResearchUnifiedSettings">
     <style>Medals</style>
     <disableTechLevelCostFactor>False</disableTechLevelCostFactor>
   </ModSettings>
