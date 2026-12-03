@@ -2,6 +2,5 @@
 <SettingsBlock>
   <ModSettings Class="ResearchUnified.ResearchUnifiedSettings">
     <style>Medals</style>
-    <disableTechLevelCostFactor>False</disableTechLevelCostFactor>
   </ModSettings>
 </SettingsBlock>
