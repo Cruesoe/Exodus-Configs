@@ -27,7 +27,7 @@
         <li>RimWorld.QuestGen.QuestNode_SubScript</li>
       </values>
     </loadedTypesByFullNameSinceLastSession>
-    <typeCacheAssemblyFingerprint>f71ffc08f71ca1b1b6516c4f1e768c2f7eefa962fb0f8c350a7521f440cd9b60</typeCacheAssemblyFingerprint>
+    <typeCacheAssemblyFingerprint>a6e3d20ba14094452276c48600f46999513f16bfe719cb63e90df25fa368e948</typeCacheAssemblyFingerprint>
     <modsInLastSession>
       <li>garethp.modlistconfigurator</li>
       <li>brrainz.harmony</li>
@@ -54,6 +54,7 @@
       <li>mjcg.wheresmytreasure</li>
       <li>lazyfridaystudio.uirethemed.core</li>
       <li>og.automaticpowerswitch</li>
+      <li>og.immersive.filter</li>
       <li>sbz.bookcase</li>
       <li>sbz.neatstoragefridge</li>
       <li>sbz.gravshipstorage</li>
@@ -94,6 +95,7 @@
       <li>leo.butcheryscales</li>
       <li>tsa.caravanskillsort</li>
       <li>cedaro.csa</li>
+      <li>zylle.childboodbackstories</li>
       <li>zylle.childrensdrawings</li>
       <li>kearril.choosewheretoland</li>
       <li>danzinagri.christiandeitynamesfix</li>
@@ -105,6 +107,7 @@
       <li>petetimessix.compacthediffs</li>
       <li>danzinagri.foodpriority</li>
       <li>sk.cfinfestations</li>
+      <li>saltgin.coolerorientationalert</li>
       <li>ferny.corpsedescriptionfix</li>
       <li>sk.covereduglynullifier</li>
       <li>mlie.customprisonerinteractions</li>
@@ -150,6 +153,7 @@
       <li>mlie.haulminedchunks</li>
       <li>syrus.heatmap</li>
       <li>aoba.hemogendirect</li>
+      <li>ucp.holodancers</li>
       <li>iworosiak.holsters</li>
       <li>mlie.iclearlyhaveenough</li>
       <li>zal.imissmylimbs</li>
@@ -197,6 +201,7 @@
       <li>andromeda.packablecontainers</li>
       <li>llunak.pathfindingavoidance</li>
       <li>segaswolf.pawneditor.fork</li>
+      <li>nawjak.pawnsondisplay</li>
       <li>remi.perfectplacement</li>
       <li>arkymn.slowerpawntickrate</li>
       <li>arkymn.performanceesmolas</li>
@@ -294,8 +299,12 @@
       <li>vanillaexpanded.vee</li>
       <li>puremj.mjrimmods.vanillafixhaulafterslaughter</li>
       <li>vanillaexpanded.vfecore</li>
+      <li>vanillaexpanded.vfearchitect</li>
+      <li>vanillaexpanded.gravship</li>
+      <li>vanillaexpanded.gravship2</li>
       <li>vanillaexpanded.vhe</li>
       <li>neronix17.retexture.vanillahair</li>
+      <li>vanillaexpanded.outposts</li>
       <li>neronix17.hd.pawns</li>
       <li>mlie.variousspaceshipchunk</li>
       <li>visibleraidpoints.1trickpwnyta</li>
@@ -343,8 +352,6 @@
       <li>andromeda.niceplantsmenu</li>
       <li>sugarcube.puahsharedstorage</li>
       <li>etrt.practicalpemmican</li>
-      <li>cruesoe.research.levels</li>
-      <li>cruesoe.research.organized</li>
       <li>cruesoe.resourcereadoutplus</li>
       <li>meathax.showmeyourtools</li>
       <li>asunib.theseareourpeople</li>
@@ -356,12 +363,13 @@
       <li>ferny.betterarchitect</li>
       <li>el.biotechmechrt</li>
       <li>ih.clean.textures</li>
+      <li>cruesoe.colonydefaults</li>
       <li>koberiddle.disableanimatedmarsh</li>
       <li>cruesoe.divisionoflabor</li>
-      <li>cruesoe.exoduscore</li>
       <li>gerrymon.uvt</li>
       <li>tidal.morevanilla.textures</li>
       <li>hicon.nicebilltabexpansion</li>
+      <li>cruesoe.research.unified</li>
       <li>cruesoe.ritualcontrol</li>
       <li>sirvan.mechanitorretexture</li>
       <li>sirvan.mwretextured</li>

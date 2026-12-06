@@ -1,9 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.ColonistCard.UIRethemedColonistCardSettings">
     <cardWidthSize2>0.800000012</cardWidthSize2>
     <skillProgress>False</skillProgress>
-    <skillNotches>False</skillNotches>
     <skillBarHeight>1</skillBarHeight>
     <hiddenNeeds>
       <li>VQE_Lifespan</li>
@@ -23,21 +22,35 @@
       <li>Comfort</li>
       <li>Beauty</li>
     </hiddenNeeds>
+    <shownNeeds />
     <hideDrugNeeds>True</hideDrugNeeds>
+    <needOrder />
     <kindWidths>
       <keys>
         <li>GrowingZone</li>
         <li>Person</li>
+        <li>Building</li>
+        <li>Medicine</li>
       </keys>
       <values>
         <li>0.699999988</li>
-        <li>0.800000012</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
       </values>
     </kindWidths>
     <kindHeights>
       <keys />
       <values />
     </kindHeights>
+    <kindPictures>
+      <keys />
+      <values />
+    </kindPictures>
+    <kindIcons>
+      <keys />
+      <values />
+    </kindIcons>
     <offPortraits />
     <offPortraitMarks />
     <cardLayouts>
@@ -199,7 +212,7 @@
       </values>
     </cardLayouts>
     <offKinds />
-    <layoutVersion>2</layoutVersion>
+    <layoutVersion>3</layoutVersion>
     <openSettings>
       <li>Pawns</li>
       <li>Card</li>
@@ -207,5 +220,6 @@
       <li>Style</li>
     </openSettings>
     <tabOrder />
+    <hiddenTabs />
   </ModSettings>
 </SettingsBlock>
