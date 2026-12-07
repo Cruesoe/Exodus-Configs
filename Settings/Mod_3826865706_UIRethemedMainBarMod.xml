@@ -149,14 +149,6 @@
           </children>
         </li>
         <li>
-          <key>RimTalkDebug</key>
-          <children />
-        </li>
-        <li>
-          <key>RocketWindow</key>
-          <children />
-        </li>
-        <li>
           <key>UIRethemedMainBar_Search</key>
           <children />
         </li>
