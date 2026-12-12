@@ -1,13 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="ResearchOrganized.ResearchOrganizedSettings">
     <combineAllTabs>True</combineAllTabs>
     <combineIndustrial>True</combineIndustrial>
-    <ignoreEras>True</ignoreEras>
     <separateEras>True</separateEras>
     <crossEraLines>False</crossEraLines>
-    <disableCustomColors>True</disableCustomColors>
     <showTabProjectCounts>True</showTabProjectCounts>
+    <writeLayoutLog>True</writeLayoutLog>
     <fullScreenResearch>True</fullScreenResearch>
+    <classicCards>True</classicCards>
+    <fullScreenTreeHeight>1076</fullScreenTreeHeight>
   </ModSettings>
 </SettingsBlock>
