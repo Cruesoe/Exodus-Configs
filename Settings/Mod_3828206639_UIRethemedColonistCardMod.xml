@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.ColonistCard.UIRethemedColonistCardSettings">
-    <cardWidthSize2>0.800000012</cardWidthSize2>
+    <cardWidthSize2>0.699999988</cardWidthSize2>
     <skillProgress>False</skillProgress>
     <skillBarHeight>1</skillBarHeight>
     <hiddenNeeds>
@@ -29,14 +29,10 @@
       <keys>
         <li>GrowingZone</li>
         <li>Person</li>
-        <li>Building</li>
-        <li>Medicine</li>
       </keys>
       <values>
         <li>0.699999988</li>
-        <li>0.699999988</li>
-        <li>0.699999988</li>
-        <li>0.699999988</li>
+        <li>0.800000012</li>
       </values>
     </kindWidths>
     <kindHeights>
@@ -53,11 +49,13 @@
     </kindIcons>
     <offPortraits />
     <offPortraitMarks />
+    <offPortraitClicks />
     <cardLayouts>
       <keys>
         <li>Person</li>
         <li>GrowingZone</li>
         <li>Plant</li>
+        <li>Building</li>
       </keys>
       <values>
         <li>
@@ -209,14 +207,58 @@
             </li>
           </rows>
         </li>
+        <li>
+          <rows>
+            <li>
+              <group>True</group>
+              <align>Fixed</align>
+              <cells>
+                <li>
+                  <block>HitPoints</block>
+                  <width>2</width>
+                </li>
+                <li>
+                  <block>Power</block>
+                </li>
+                <li>
+                  <block>Fuel</block>
+                </li>
+                <li>
+                  <block>Battery</block>
+                </li>
+                <li>
+                  <block>Stat:Comfort</block>
+                </li>
+                <li>
+                  <block>Stat:Beauty</block>
+                </li>
+              </cells>
+            </li>
+            <li>
+              <cells>
+                <li>
+                  <block>Quality</block>
+                </li>
+              </cells>
+            </li>
+            <li>
+              <splitter>True</splitter>
+              <cells />
+            </li>
+            <li>
+              <cells>
+                <li>
+                  <block>InfoText</block>
+                </li>
+              </cells>
+            </li>
+          </rows>
+        </li>
       </values>
     </cardLayouts>
     <offKinds />
     <layoutVersion>3</layoutVersion>
     <openSettings>
-      <li>Pawns</li>
-      <li>Card</li>
-      <li>Needs</li>
       <li>Style</li>
     </openSettings>
     <tabOrder />

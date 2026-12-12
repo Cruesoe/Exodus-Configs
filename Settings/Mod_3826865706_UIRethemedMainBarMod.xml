@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.MainBar.UIRethemedMainBarSettings">
     <groupsOnHover>True</groupsOnHover>
@@ -8,6 +8,9 @@
     <barItemsVersion>1</barItemsVersion>
     <readoutIcons>True</readoutIcons>
     <hiddenMenuEntries />
+    <shownMenuEntries>
+      <li>UIRethemedSaves_SaveAndQuitToOS</li>
+    </shownMenuEntries>
     <layout>
       <nodes>
         <li>
@@ -39,6 +42,10 @@
           <children />
         </li>
         <li>
+          <key>UIRethemedPlants_Harvests</key>
+          <children />
+        </li>
+        <li>
           <key>Mechs</key>
           <children />
         </li>
@@ -59,10 +66,6 @@
           <children />
         </li>
         <li>
-          <key>Ideos</key>
-          <children />
-        </li>
-        <li>
           <key>Group_6</key>
           <kind>Group</kind>
           <children>
@@ -71,7 +74,7 @@
               <children />
             </li>
             <li>
-              <key>RitualControl_Rituals</key>
+              <key>ColonyHistory_Chronicle</key>
               <children />
             </li>
             <li>
@@ -87,7 +90,7 @@
               <children />
             </li>
             <li>
-              <key>ColonyHistory_Chronicle</key>
+              <key>RitualControl_Rituals</key>
               <children />
             </li>
           </children>
@@ -106,6 +109,10 @@
             </li>
             <li>
               <key>Factions</key>
+              <children />
+            </li>
+            <li>
+              <key>Ideos</key>
               <children />
             </li>
           </children>
@@ -149,6 +156,18 @@
           </children>
         </li>
         <li>
+          <key>RimTalkDebug</key>
+          <children />
+        </li>
+        <li>
+          <key>NLFaceSelectTab</key>
+          <children />
+        </li>
+        <li>
+          <key>RocketWindow</key>
+          <children />
+        </li>
+        <li>
           <key>UIRethemedMainBar_Search</key>
           <children />
         </li>
@@ -157,7 +176,8 @@
     </layout>
     <hiddenButtons>
       <li>UIRethemedMainBar_Search</li>
-      <li>Rimblings_VoiceEditor</li>
+      <li>RocketWindow</li>
+      <li>NLFaceSelectTab</li>
     </hiddenButtons>
     <buttonNames>
       <keys>
@@ -178,15 +198,13 @@
         <li>ColonySummary_Summary</li>
         <li>ColonistSummary_Summary</li>
         <li>ColonyHistory_Chronicle</li>
-        <li>RitualControl_Rituals</li>
       </keys>
       <values>
         <li>UIRethemedCore/Phosphor/globe-hemisphere-west</li>
         <li>UIRethemedRelationships/MainButtons/users-three</li>
         <li>UIRethemedCore/Phosphor/table</li>
         <li>UIRethemedCore/Phosphor/table</li>
-        <li>UIRethemedCore/Phosphor/book-open</li>
-        <li>UIRethemedCore/Phosphor/hands-praying</li>
+        <li>UI/Buttons/MainButtons/IconHistory</li>
       </values>
     </buttonIcons>
     <buttonColours>
@@ -198,11 +216,13 @@
         <li>Group_5</li>
         <li>Group_1</li>
         <li>Group_6</li>
+        <li>Architect</li>
       </keys>
       <values>
         <li>Icons</li>
         <li>Icons</li>
         <li>Icons</li>
+        <li>IconsAndNames</li>
       </values>
     </buttonStyles>
     <barHeight>40</barHeight>

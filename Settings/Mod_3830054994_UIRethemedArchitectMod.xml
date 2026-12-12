@@ -1,19 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.Architect.UIRethemedArchitectSettings">
     <widthScale>2</widthScale>
     <heightScale>0.799999952</heightScale>
-    <detailsCompact>True</detailsCompact>
     <backgroundOpacity>0.599999964</backgroundOpacity>
     <labels>False</labels>
     <stockOutline>False</stockOutline>
-    <focusSearch>True</focusSearch>
-    <groupsColumn>True</groupsColumn>
-    <hideWhilePlacing>True</hideWhilePlacing>
-    <favouritesDial>True</favouritesDial>
     <version>2</version>
     <keepSeparate />
     <nestsOff />
+    <categorySorts />
     <detailStats>
       <li>Work</li>
       <li>Beauty</li>
@@ -31,6 +27,7 @@
       <li>Window</li>
       <li>Dial</li>
     </openSettings>
+    <helpFolded />
     <layout>
       <nodes>
         <li>
@@ -361,6 +358,14 @@
             </li>
             <li>
               <key>Ferny_FloorsClean</key>
+              <children />
+            </li>
+            <li>
+              <key>Ferny_FloorsSynthetic</key>
+              <children />
+            </li>
+            <li>
+              <key>Ferny_FloorsFree</key>
               <children />
             </li>
             <li>
@@ -864,10 +869,12 @@
       <li>type:RimWorld.Designator_RemoveFloor</li>
       <li>type:RimWorld.Designator_AreaAllowedExpand</li>
       <li>type:RimWorld.Designator_Deconstruct</li>
-      <li>type:RimWorld.Designator_Open</li>
+      <li>type:RimWorld.Designator_Cancel</li>
     </favourites>
     <hiddenItems />
-    <wrapped />
+    <wrapped>
+      <li>-1539479053|DrugLab</li>
+    </wrapped>
     <revealed />
   </ModSettings>
 </SettingsBlock>
