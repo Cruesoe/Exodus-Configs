@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="RimEmbark.RimEmbarkSettings">
     <filter>
@@ -11,7 +11,6 @@
           <li>Biome/Desert</li>
           <li>Feature/Caves</li>
           <li>Feature/Muddy</li>
-          <li>Biome/TemperateForest</li>
         </keys>
         <values>
           <li>Include</li>
@@ -21,7 +20,6 @@
           <li>Exclude</li>
           <li>Exclude</li>
           <li>Exclude</li>
-          <li>Include</li>
         </values>
       </options>
       <ranges>
@@ -31,7 +29,7 @@
           <li>AvgTemp</li>
         </keys>
         <values>
-          <li>50~60</li>
+          <li>60~60</li>
           <li>13~100</li>
           <li>0~20</li>
         </values>

@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="ilyvion.LoadingProgress.Settings">
     <showInGameLoadingProgress>False</showInGameLoadingProgress>
-    <lastLoadingModHash>528267588</lastLoadingModHash>
+    <lastLoadingModHash>-1001035092</lastLoadingModHash>
     <loadingTimes>
-      <li>38.482872</li>
-      <li>29.2158298</li>
+      <li>21.948679</li>
     </loadingTimes>
     <loadingTimesMeasuredToMenu>True</loadingTimesMeasuredToMenu>
   </ModSettings>

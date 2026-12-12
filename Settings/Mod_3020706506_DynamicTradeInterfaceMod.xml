@@ -2,7 +2,7 @@
 <SettingsBlock>
   <ModSettings Class="DynamicTradeInterface.Mod.DynamicTradeInterfaceSettings">
     <TradeWidthPercentage>0.859375</TradeWidthPercentage>
-    <TradeHeightPercentage>0.845312476</TradeHeightPercentage>
+    <TradeHeightPercentage>0.837499976</TradeHeightPercentage>
     <ShowAvailableOnMap>False</ShowAvailableOnMap>
     <DynamicButtons>False</DynamicButtons>
     <RowFont>Tiny</RowFont>
