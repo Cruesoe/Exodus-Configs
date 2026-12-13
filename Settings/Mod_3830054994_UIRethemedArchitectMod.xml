@@ -873,8 +873,19 @@
     </favourites>
     <hiddenItems />
     <wrapped>
-      <li>-1539479053|DrugLab</li>
+      <li>-1539479053|NatureShrine_Large</li>
+      <li>-1539479053|NatureShrine_Small</li>
+      <li>-1539479053|GoldTile</li>
     </wrapped>
-    <revealed />
+    <revealed>
+      <li>-1539479053|DrugLab</li>
+      <li>-1539479053|FueledSmithy</li>
+      <li>-1539479053|ElectricSmithy</li>
+      <li>-1539479053|CE_BarbedWire</li>
+      <li>-1539479053|sbz_TextileRack</li>
+      <li>-1539479053|sbz_MeatHook</li>
+      <li>-1539479053|MetalTile</li>
+      <li>-1539479053|SilverTile</li>
+    </revealed>
   </ModSettings>
 </SettingsBlock>

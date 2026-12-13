@@ -4,7 +4,7 @@
     <groupsOnHover>True</groupsOnHover>
     <hoverToEdges>True</hoverToEdges>
     <cornerPanels />
-    <barItems>Date, Temperature, PlaySettings, Wind</barItems>
+    <barItems>Date, PlaySettings, Wind</barItems>
     <barItemsVersion>1</barItemsVersion>
     <readoutIcons>True</readoutIcons>
     <hiddenMenuEntries />
@@ -93,6 +93,10 @@
               <key>RitualControl_Rituals</key>
               <children />
             </li>
+            <li>
+              <key>UIRethemedNotifications_Calendar</key>
+              <children />
+            </li>
           </children>
         </li>
         <li>
@@ -118,42 +122,32 @@
           </children>
         </li>
         <li>
-          <key>Group_1</key>
-          <kind>Group</kind>
-          <children>
-            <li>
-              <key>UIRethemedNotifications_Calendar</key>
-              <children />
-            </li>
-            <li>
-              <key>Guests</key>
-              <children />
-            </li>
-            <li>
-              <key>Patients</key>
-              <children />
-            </li>
-            <li>
-              <key>VFEE_Royalty</key>
-              <children />
-            </li>
-            <li>
-              <key>AutoRituals</key>
-              <children />
-            </li>
-            <li>
-              <key>InMemoriam</key>
-              <children />
-            </li>
-            <li>
-              <key>FoodPriority</key>
-              <children />
-            </li>
-            <li>
-              <key>Rimblings_VoiceEditor</key>
-              <children />
-            </li>
-          </children>
+          <key>Guests</key>
+          <children />
+        </li>
+        <li>
+          <key>Patients</key>
+          <children />
+        </li>
+        <li>
+          <key>VFEE_Royalty</key>
+          <children />
+        </li>
+        <li>
+          <key>AutoRituals</key>
+          <children />
+        </li>
+        <li>
+          <key>InMemoriam</key>
+          <children />
+        </li>
+        <li>
+          <key>FoodPriority</key>
+          <children />
+        </li>
+        <li>
+          <key>Rimblings_VoiceEditor</key>
+          <children />
         </li>
         <li>
           <key>RimTalkDebug</key>
@@ -181,12 +175,10 @@
     </hiddenButtons>
     <buttonNames>
       <keys>
-        <li>Group_1</li>
         <li>Group_5</li>
         <li>Group_6</li>
       </keys>
       <values>
-        <li>Tools</li>
         <li>New group</li>
         <li>New group</li>
       </values>
@@ -198,6 +190,7 @@
         <li>ColonySummary_Summary</li>
         <li>ColonistSummary_Summary</li>
         <li>ColonyHistory_Chronicle</li>
+        <li>RitualControl_Rituals</li>
       </keys>
       <values>
         <li>UIRethemedCore/Phosphor/globe-hemisphere-west</li>
@@ -205,6 +198,7 @@
         <li>UIRethemedCore/Phosphor/table</li>
         <li>UIRethemedCore/Phosphor/table</li>
         <li>UI/Buttons/MainButtons/IconHistory</li>
+        <li>UIRethemedCore/Phosphor/hands-praying</li>
       </values>
     </buttonIcons>
     <buttonColours>
@@ -214,20 +208,14 @@
     <buttonStyles>
       <keys>
         <li>Group_5</li>
-        <li>Group_1</li>
         <li>Group_6</li>
-        <li>Architect</li>
       </keys>
       <values>
         <li>Icons</li>
         <li>Icons</li>
-        <li>Icons</li>
-        <li>IconsAndNames</li>
       </values>
     </buttonStyles>
-    <barHeight>40</barHeight>
     <roundedButtons>False</roundedButtons>
-    <buttonPadding>2</buttonPadding>
     <fillBar>True</fillBar>
     <openSettings>
       <li>Style</li>

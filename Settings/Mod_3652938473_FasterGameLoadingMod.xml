@@ -8,6 +8,7 @@
     <loadedTypesByFullNameSinceLastSession>
       <keys>
         <li>jobDef</li>
+        <li>CombatExtended.Building_AutoLoaderCE</li>
         <li>QuestNode_UnSet|ns|RimWorld.QuestGen</li>
         <li>JobDriver_RadioTalking</li>
         <li>SymbolResolver_Interior_Gravcore|ns|RimWorld.BaseGen</li>
@@ -19,6 +20,7 @@
       </keys>
       <values>
         <li>Verse.JobDef</li>
+        <li>CombatExtended.Building_AutoloaderCE</li>
         <li>RimWorld.QuestGen.QuestNode_Unset</li>
         <li>RimWorld.JobDriver_Radiotalking</li>
         <li>RimWorld.BaseGen.SymbolResolver_Interior_GravCore</li>
@@ -29,8 +31,9 @@
         <li>RimWorld.QuestGen.QuestNode_SubScript</li>
       </values>
     </loadedTypesByFullNameSinceLastSession>
-    <typeCacheAssemblyFingerprint>a4edbff32c358d815f0f4dfb823eb33f875cd0eab03229611eb106985bcb7be9</typeCacheAssemblyFingerprint>
+    <typeCacheAssemblyFingerprint>def56f76116d0530ad650ef305b36953295cc19d8cc06a04d417da08d2599988</typeCacheAssemblyFingerprint>
     <modsInLastSession>
+      <li>garethp.modlistconfigurator</li>
       <li>brrainz.harmony</li>
       <li>aruclya.rimworldloadingoptimizer</li>
       <li>ilyvion.loadingprogress</li>
@@ -94,6 +97,8 @@
       <li>rabiosus.drawfromcenter</li>
       <li>zeracronius.dynamictradeinterface</li>
       <li>gondragon.electricgrid</li>
+      <li>cruesoe.exodusconfigs</li>
+      <li>cruesoe.exodustheexile</li>
       <li>cruesoe.favoritecolorpicker</li>
       <li>ferny.featuresgapfix</li>
       <li>kathanon.floatsubmenu</li>
@@ -166,6 +171,7 @@
       <li>sk.sweetvictory</li>
       <li>nachotoast.tradershowxenotype</li>
       <li>tsa.trapgridplacement</li>
+      <li>madarauchiha.undraftaftertucking</li>
       <li>andromeda.usefulmarks</li>
       <li>neronix17.retexture.vanillabeards</li>
       <li>vanillaexpanded.vee</li>
@@ -211,34 +217,35 @@
       <li>cruesoe.resourcereadoutplus</li>
       <li>cruesoe.ritualcontrol</li>
       <li>keno.tuckedfurniture</li>
-      <li>vanillaexpanded.vtexe</li>
-      <li>cf.anomalyupscaled2x</li>
-      <li>cf.odysseyupscaled2x</li>
       <li>snues.autoarm</li>
       <li>ferny.categoriesdropdowns</li>
       <li>cruesoe.betterceloadouts</li>
-      <li>el.biotechmechrt</li>
       <li>cruesoe.colonyalert</li>
       <li>cruesoe.colonydefaults</li>
       <li>ceteam.combatextendedarmors</li>
       <li>ceteam.combatextendedguns</li>
       <li>ceteam.combatextendedmelee</li>
       <li>cruesoe.divisionoflabor</li>
-      <li>gerrymon.uvt</li>
       <li>cruesoe.morenotifications</li>
-      <li>tidal.morevanilla.textures</li>
       <li>cruesoe.semirandompfork.continued</li>
       <li>meathax.showmeyourtools</li>
+      <li>vanillaexpanded.vtexe.facialanims</li>
+      <li>ferny.betterarchitect</li>
+      <li>andromeda.nicebilltab</li>
+      <li>rosalina.mating.press</li>
+      <li>hicon.nicebilltabexpansion</li>
+      <li>vanillaexpanded.vtexe</li>
+      <li>exhibitonist.sexwith.euterpe</li>
+      <li>cf.anomalyupscaled2x</li>
+      <li>cf.odysseyupscaled2x</li>
+      <li>el.biotechmechrt</li>
+      <li>gerrymon.uvt</li>
+      <li>tidal.morevanilla.textures</li>
       <li>sirvan.mechanitorretexture</li>
       <li>sirvan.mwretextured</li>
       <li>auntydonna.mechanoidslagchunksretextured</li>
-      <li>vanillaexpanded.vtexe.facialanims</li>
-      <li>exhibitonist.sexwith.euterpe</li>
-      <li>ferny.betterarchitect</li>
-      <li>andromeda.nicebilltab</li>
       <li>tied.parkaretex</li>
       <li>stokes.simplehoodcape</li>
-      <li>hicon.nicebilltabexpansion</li>
       <li>seohyeon.optimizationmeats</li>
       <li>taranchuk.performanceoptimizer</li>
       <li>vr.missilegirl</li>

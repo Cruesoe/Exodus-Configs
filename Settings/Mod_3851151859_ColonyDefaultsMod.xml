@@ -232,7 +232,10 @@
     <defaultAssignments IsNull="True" />
     <defaultAssignmentsSlave IsNull="True" />
     <defaultAreas IsNull="True" />
-    <billDefaults IsNull="True" />
+    <billDefaults>
+      <storeMode>DropOnFloor</storeMode>
+      <ingredientSearchRadius>9.52240372</ingredientSearchRadius>
+    </billDefaults>
     <billTemplates>
       <li>
         <name>Butcher spot</name>
