@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="VEE.Settings.VEESettings">
     <daysBetweenPurpleEvent>300</daysBetweenPurpleEvent>
@@ -74,6 +74,82 @@
         <li>Eclipse</li>
         <li>SolarFlare</li>
         <li>Aurora</li>
+        <li>LE_GauranlenBloom</li>
+        <li>LE_VegetativeSpurt</li>
+        <li>LE_DielectricResonance</li>
+        <li>LE_PsychicCalm</li>
+        <li>LE_MagneticMiracle</li>
+        <li>LE_FeralNeurotoxin</li>
+        <li>LE_InfrasonicTremor</li>
+        <li>LE_DissipationEMP</li>
+        <li>LE_SubspaceNoise</li>
+        <li>LE_MechanoidOverclock</li>
+        <li>LE_MechanoidThrottling</li>
+        <li>LE_MechaniteCloud</li>
+        <li>LE_PsychicDeadzone</li>
+        <li>LE_PsychicEcho</li>
+        <li>LE_DimensionalJitter</li>
+        <li>LE_EmberFallout</li>
+        <li>LE_SubatomicTurbulence</li>
+        <li>LE_DrySpell</li>
+        <li>LE_DielectricInterference</li>
+        <li>LE_PsychicAggression</li>
+        <li>LE_MagneticDisruption</li>
+        <li>LE_AnimaBloom</li>
+        <li>LE_BlackMarket</li>
+        <li>LE_Gift</li>
+        <li>LE_MassInspiration</li>
+        <li>LE_NutrientRain</li>
+        <li>LE_RebelPlanExposed</li>
+        <li>LE_ResearchBreakthrough</li>
+        <li>LE_SilverShower</li>
+        <li>LE_SuddenEpiphany</li>
+        <li>LE_PowerTrip</li>
+        <li>LE_PredatorPasses</li>
+        <li>LE_WashedUpFlotsam</li>
+        <li>LE_CargoPodsWastepack</li>
+        <li>LE_FrayedWires</li>
+        <li>LE_MedicineSpoiled</li>
+        <li>LE_MigratingForests</li>
+        <li>LE_PowerDrain</li>
+        <li>LE_RatInfestation</li>
+        <li>LE_ResearchSetback</li>
+        <li>LE_ArchotechPsychosis</li>
+        <li>LE_FireSupportBase</li>
+        <li>LE_ForwardOperatingBase</li>
+        <li>LE_RiseTrees</li>
+        <li>LE_RaidEnemy_SanguophageHunter</li>
+        <li>LE_ShipCrash</li>
+        <li>LE_InterdictionPoint</li>
+        <li>LE_Mimic</li>
+        <li>LE_TurretMalfunction</li>
+        <li>LE_ForceWeather_Clear</li>
+        <li>LE_ForceWeather_Fog</li>
+        <li>LE_ForceWeather_Rain</li>
+        <li>LE_ForceWeather_SnowGentle</li>
+        <li>LE_ForceWeather_Windy</li>
+        <li>LE_ForceWeather_Overcast</li>
+        <li>LE_ForceWeather_DryThunderstorm</li>
+        <li>LE_ForceWeather_RainyThunderstorm</li>
+        <li>LE_ForceWeather_FoggyRain</li>
+        <li>LE_ForceWeather_SnowHard</li>
+        <li>LE_ForceWeather_Sandstorm</li>
+        <li>LE_ForceWeather_BlindFog</li>
+        <li>LE_ForceWeather_Blizzard</li>
+        <li>LE_ForceWeather_TorrentialRain</li>
+        <li>LE_ForceWeather_ToxRain</li>
+        <li>LE_AtmosphericAphrodisiac</li>
+        <li>LE_AtmosphericExcitant</li>
+        <li>LE_AtmosphericHallucinogen</li>
+        <li>LE_GravityHigh</li>
+        <li>LE_GravityLow</li>
+        <li>LE_NutrientSurge</li>
+        <li>LE_ArtisticRenaissance</li>
+        <li>LE_EconomicDepression</li>
+        <li>LE_FavorableReputation</li>
+        <li>LE_SupplyChainShortage</li>
+        <li>LE_BiomeExpansion</li>
+        <li>LE_ScandalousInsult</li>
         <li>VolcanicAsh</li>
         <li>LavaEmergence</li>
         <li>SeasonalFlooding</li>
@@ -103,7 +179,80 @@
         <li>VEE_PsychicRain</li>
         <li>VEE_LongNight</li>
         <li>VEE_PsychicBloom</li>
+        <li>SrFactionWar</li>
+        <li>SrFactionWarShellingSiteGenerate</li>
+        <li>SrFactionWarContentionSiteGenerate</li>
+        <li>SrFactionWarTempCampSiteGenerate</li>
+        <li>TWRL_Incident_RainbowSpectrum</li>
+        <li>AA_Incident_Aerofleets</li>
+        <li>AA_IncidentStalkingArcticLion</li>
+        <li>AA_IncidentBlizzariskClutchMother</li>
+        <li>AA_IncidentDunealiskClutchMother</li>
+        <li>AA_IncidentFeraliskClutchMother</li>
+        <li>AA_IncidentAnimaliskEnters</li>
+        <li>AA_IncidentSummitCrab</li>
+        <li>AA_CactipineDropPod</li>
+        <li>AA_Incident_Gallatross</li>
+        <li>AA_BehemothPasses</li>
+        <li>AA_Incident_SkyMeteorite</li>
+        <li>AA_Incident_Bumbledrones</li>
+        <li>AA_Incident_BlackHive</li>
+        <li>AA_MimeWandererJoinQuest</li>
+        <li>AA_IncidentFungalHusk</li>
+        <li>AB_AcidRain</li>
+        <li>LichAttack</li>
+        <li>DA_GoldiloxPasses</li>
+        <li>DA_HibernatingTroll</li>
+        <li>DA_MigratingRockTroll</li>
+        <li>DA_TrollOutbreak_Incident</li>
+        <li>DA_TrollBurrow_Incident</li>
+        <li>DA_SnaptoadSpawn</li>
+        <li>DA_SnaptoadFrogletSpawn</li>
+        <li>DA_IroncasketBeetleSpawn</li>
+        <li>DA_LeviathanSpawn</li>
+        <li>DA_LeviathanSpawnNest</li>
+        <li>DA_SilveryMoleSpawn</li>
+        <li>DireRaidEnemy</li>
+        <li>EE_SelfTameCustom</li>
+        <li>EE_SmallHerdMigration</li>
+        <li>BGM_WandererJoins_Sovereign</li>
+        <li>Hotspring_HotspringJoiner</li>
+        <li>AmbrosiaAnimalsLGE</li>
+        <li>NewSettlementLGE</li>
+        <li>MassCasualtyEvent</li>
+        <li>VisitorGroupSpacerCruise</li>
+        <li>VisitorGroupSpacerLuxury</li>
+        <li>HappyGuestJoins</li>
+        <li>CBC_Incident</li>
+        <li>DankPyon_DaerPasses</li>
+        <li>DankPyon_LindwurmPasses</li>
+        <li>DankPyon_GriffonPasses</li>
+        <li>DankPyon_TrollPasses</li>
+        <li>DankPyon_GolemImpactor</li>
+        <li>DankPyon_Mineshaftfestation</li>
+        <li>MA_DunbearAwakens</li>
+        <li>MA_PlastemmothMigration</li>
+        <li>MA_SimbakubHunt</li>
+        <li>MA_StructureEmergesIncident</li>
         <li>RG_DevilDusts</li>
+        <li>RoyalThrumboPass</li>
+        <li>Mifune_RaidFriendly</li>
+        <li>USH_ShortCircuit</li>
+        <li>USH_OverclockIncident</li>
+        <li>USH_PerplexIncident</li>
+        <li>USH_BlackBoxDrop</li>
+        <li>AEXP_ExtintAnimalsPasses</li>
+        <li>VAEWaste_WasteAnimalsWanderIn</li>
+        <li>VFED_PropagandaDrop</li>
+        <li>VFED_Raid_Absolver</li>
+        <li>VFEI_InfestedChunkCrash</li>
+        <li>VFEI_InfestedPartCrash</li>
+        <li>VFEI_InfestedModuleCrash</li>
+        <li>VFEI_LargeInfestation</li>
+        <li>VFEI_BurrowSiege</li>
+        <li>VFEM_PillageRaid</li>
+        <li>ProtectionFee</li>
+        <li>ProtectionFeeLTS</li>
         <li>VGE_SpaceSolarFlare</li>
         <li>VGE_GravitationalAnomaly</li>
         <li>VGE_Comet</li>
@@ -113,9 +262,178 @@
         <li>VGE_DustCloud</li>
         <li>VGE_ToxicDustCloud</li>
         <li>VGE_EscapePodCrash</li>
+        <li>VME_JunkChunkDrop</li>
+        <li>VEE_Alphabeavers</li>
+        <li>VEE_MigratoryHerds</li>
+        <li>VEE_Infestation</li>
+        <li>VEE_TornadoAlley</li>
+        <li>VEE_FertileRains</li>
         <li>VEE_Aurora</li>
+        <li>VPE_EltexMeteorite</li>
+        <li>VRE_FungoidShipPartCrash</li>
+        <li>VRE_ChestburstWandererJoinQuest</li>
+        <li>LE_UnexpectedMineralSeams</li>
       </keys>
       <values>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>False</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>False</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>False</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>False</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>False</li>
+        <li>False</li>
+        <li>False</li>
+        <li>False</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>False</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
+        <li>True</li>
         <li>True</li>
         <li>True</li>
         <li>True</li>
@@ -300,6 +618,82 @@
         <li>Eclipse</li>
         <li>SolarFlare</li>
         <li>Aurora</li>
+        <li>LE_GauranlenBloom</li>
+        <li>LE_VegetativeSpurt</li>
+        <li>LE_DielectricResonance</li>
+        <li>LE_PsychicCalm</li>
+        <li>LE_MagneticMiracle</li>
+        <li>LE_FeralNeurotoxin</li>
+        <li>LE_InfrasonicTremor</li>
+        <li>LE_DissipationEMP</li>
+        <li>LE_SubspaceNoise</li>
+        <li>LE_MechanoidOverclock</li>
+        <li>LE_MechanoidThrottling</li>
+        <li>LE_MechaniteCloud</li>
+        <li>LE_PsychicDeadzone</li>
+        <li>LE_PsychicEcho</li>
+        <li>LE_DimensionalJitter</li>
+        <li>LE_EmberFallout</li>
+        <li>LE_SubatomicTurbulence</li>
+        <li>LE_DrySpell</li>
+        <li>LE_DielectricInterference</li>
+        <li>LE_PsychicAggression</li>
+        <li>LE_MagneticDisruption</li>
+        <li>LE_AnimaBloom</li>
+        <li>LE_BlackMarket</li>
+        <li>LE_Gift</li>
+        <li>LE_MassInspiration</li>
+        <li>LE_NutrientRain</li>
+        <li>LE_RebelPlanExposed</li>
+        <li>LE_ResearchBreakthrough</li>
+        <li>LE_SilverShower</li>
+        <li>LE_SuddenEpiphany</li>
+        <li>LE_PowerTrip</li>
+        <li>LE_PredatorPasses</li>
+        <li>LE_WashedUpFlotsam</li>
+        <li>LE_CargoPodsWastepack</li>
+        <li>LE_FrayedWires</li>
+        <li>LE_MedicineSpoiled</li>
+        <li>LE_MigratingForests</li>
+        <li>LE_PowerDrain</li>
+        <li>LE_RatInfestation</li>
+        <li>LE_ResearchSetback</li>
+        <li>LE_ArchotechPsychosis</li>
+        <li>LE_FireSupportBase</li>
+        <li>LE_ForwardOperatingBase</li>
+        <li>LE_RiseTrees</li>
+        <li>LE_RaidEnemy_SanguophageHunter</li>
+        <li>LE_ShipCrash</li>
+        <li>LE_InterdictionPoint</li>
+        <li>LE_Mimic</li>
+        <li>LE_TurretMalfunction</li>
+        <li>LE_ForceWeather_Clear</li>
+        <li>LE_ForceWeather_Fog</li>
+        <li>LE_ForceWeather_Rain</li>
+        <li>LE_ForceWeather_SnowGentle</li>
+        <li>LE_ForceWeather_Windy</li>
+        <li>LE_ForceWeather_Overcast</li>
+        <li>LE_ForceWeather_DryThunderstorm</li>
+        <li>LE_ForceWeather_RainyThunderstorm</li>
+        <li>LE_ForceWeather_FoggyRain</li>
+        <li>LE_ForceWeather_SnowHard</li>
+        <li>LE_ForceWeather_Sandstorm</li>
+        <li>LE_ForceWeather_BlindFog</li>
+        <li>LE_ForceWeather_Blizzard</li>
+        <li>LE_ForceWeather_TorrentialRain</li>
+        <li>LE_ForceWeather_ToxRain</li>
+        <li>LE_AtmosphericAphrodisiac</li>
+        <li>LE_AtmosphericExcitant</li>
+        <li>LE_AtmosphericHallucinogen</li>
+        <li>LE_GravityHigh</li>
+        <li>LE_GravityLow</li>
+        <li>LE_NutrientSurge</li>
+        <li>LE_ArtisticRenaissance</li>
+        <li>LE_EconomicDepression</li>
+        <li>LE_FavorableReputation</li>
+        <li>LE_SupplyChainShortage</li>
+        <li>LE_BiomeExpansion</li>
+        <li>LE_ScandalousInsult</li>
         <li>VolcanicAsh</li>
         <li>LavaEmergence</li>
         <li>SeasonalFlooding</li>
@@ -329,7 +723,80 @@
         <li>VEE_PsychicRain</li>
         <li>VEE_LongNight</li>
         <li>VEE_PsychicBloom</li>
+        <li>SrFactionWar</li>
+        <li>SrFactionWarShellingSiteGenerate</li>
+        <li>SrFactionWarContentionSiteGenerate</li>
+        <li>SrFactionWarTempCampSiteGenerate</li>
+        <li>TWRL_Incident_RainbowSpectrum</li>
+        <li>AA_Incident_Aerofleets</li>
+        <li>AA_IncidentStalkingArcticLion</li>
+        <li>AA_IncidentBlizzariskClutchMother</li>
+        <li>AA_IncidentDunealiskClutchMother</li>
+        <li>AA_IncidentFeraliskClutchMother</li>
+        <li>AA_IncidentAnimaliskEnters</li>
+        <li>AA_IncidentSummitCrab</li>
+        <li>AA_CactipineDropPod</li>
+        <li>AA_Incident_Gallatross</li>
+        <li>AA_BehemothPasses</li>
+        <li>AA_Incident_SkyMeteorite</li>
+        <li>AA_Incident_Bumbledrones</li>
+        <li>AA_Incident_BlackHive</li>
+        <li>AA_MimeWandererJoinQuest</li>
+        <li>AA_IncidentFungalHusk</li>
+        <li>AB_AcidRain</li>
+        <li>LichAttack</li>
+        <li>DA_GoldiloxPasses</li>
+        <li>DA_HibernatingTroll</li>
+        <li>DA_MigratingRockTroll</li>
+        <li>DA_TrollOutbreak_Incident</li>
+        <li>DA_TrollBurrow_Incident</li>
+        <li>DA_SnaptoadSpawn</li>
+        <li>DA_SnaptoadFrogletSpawn</li>
+        <li>DA_IroncasketBeetleSpawn</li>
+        <li>DA_LeviathanSpawn</li>
+        <li>DA_LeviathanSpawnNest</li>
+        <li>DA_SilveryMoleSpawn</li>
+        <li>DireRaidEnemy</li>
+        <li>EE_SelfTameCustom</li>
+        <li>EE_SmallHerdMigration</li>
+        <li>BGM_WandererJoins_Sovereign</li>
+        <li>Hotspring_HotspringJoiner</li>
+        <li>AmbrosiaAnimalsLGE</li>
+        <li>NewSettlementLGE</li>
+        <li>MassCasualtyEvent</li>
+        <li>VisitorGroupSpacerCruise</li>
+        <li>VisitorGroupSpacerLuxury</li>
+        <li>HappyGuestJoins</li>
+        <li>CBC_Incident</li>
+        <li>DankPyon_DaerPasses</li>
+        <li>DankPyon_LindwurmPasses</li>
+        <li>DankPyon_GriffonPasses</li>
+        <li>DankPyon_TrollPasses</li>
+        <li>DankPyon_GolemImpactor</li>
+        <li>DankPyon_Mineshaftfestation</li>
+        <li>MA_DunbearAwakens</li>
+        <li>MA_PlastemmothMigration</li>
+        <li>MA_SimbakubHunt</li>
+        <li>MA_StructureEmergesIncident</li>
         <li>RG_DevilDusts</li>
+        <li>RoyalThrumboPass</li>
+        <li>Mifune_RaidFriendly</li>
+        <li>USH_ShortCircuit</li>
+        <li>USH_OverclockIncident</li>
+        <li>USH_PerplexIncident</li>
+        <li>USH_BlackBoxDrop</li>
+        <li>AEXP_ExtintAnimalsPasses</li>
+        <li>VAEWaste_WasteAnimalsWanderIn</li>
+        <li>VFED_PropagandaDrop</li>
+        <li>VFED_Raid_Absolver</li>
+        <li>VFEI_InfestedChunkCrash</li>
+        <li>VFEI_InfestedPartCrash</li>
+        <li>VFEI_InfestedModuleCrash</li>
+        <li>VFEI_LargeInfestation</li>
+        <li>VFEI_BurrowSiege</li>
+        <li>VFEM_PillageRaid</li>
+        <li>ProtectionFee</li>
+        <li>ProtectionFeeLTS</li>
         <li>VGE_SpaceSolarFlare</li>
         <li>VGE_GravitationalAnomaly</li>
         <li>VGE_Comet</li>
@@ -339,7 +806,17 @@
         <li>VGE_DustCloud</li>
         <li>VGE_ToxicDustCloud</li>
         <li>VGE_EscapePodCrash</li>
+        <li>VME_JunkChunkDrop</li>
+        <li>VEE_Alphabeavers</li>
+        <li>VEE_MigratoryHerds</li>
+        <li>VEE_Infestation</li>
+        <li>VEE_TornadoAlley</li>
+        <li>VEE_FertileRains</li>
         <li>VEE_Aurora</li>
+        <li>VPE_EltexMeteorite</li>
+        <li>VRE_FungoidShipPartCrash</li>
+        <li>VRE_ChestburstWandererJoinQuest</li>
+        <li>LE_UnexpectedMineralSeams</li>
       </keys>
       <values>
         <li>1</li>
@@ -412,6 +889,82 @@
         <li>1.5</li>
         <li>1.29999995</li>
         <li>1.19999993</li>
+        <li>0.119999997</li>
+        <li>0.399999976</li>
+        <li>0.649999976</li>
+        <li>1</li>
+        <li>0.399999976</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.119999997</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>0.0799999982</li>
+        <li>0.119999997</li>
+        <li>0.299999982</li>
+        <li>0.119999997</li>
+        <li>0.299999982</li>
+        <li>1</li>
+        <li>0.399999976</li>
+        <li>0.119999997</li>
+        <li>1</li>
+        <li>0.399999976</li>
+        <li>0.399999976</li>
+        <li>1</li>
+        <li>0.399999976</li>
+        <li>0.399999976</li>
+        <li>0.399999976</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.399999976</li>
+        <li>0.399999976</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.119999997</li>
+        <li>0.299999982</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.0399999991</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1.29999995</li>
+        <li>1.29999995</li>
+        <li>1.29999995</li>
+        <li>1</li>
+        <li>0.399999976</li>
+        <li>1</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.75</li>
+        <li>0.599999964</li>
+        <li>0.75</li>
+        <li>0.649999976</li>
+        <li>0.649999976</li>
+        <li>0.099999994</li>
+        <li>0.75</li>
+        <li>0.599999964</li>
+        <li>0.75</li>
+        <li>0.75</li>
+        <li>0.119999997</li>
+        <li>0.599999964</li>
         <li>1</li>
         <li>0.5</li>
         <li>3</li>
@@ -441,7 +994,80 @@
         <li>0.0399999991</li>
         <li>0.0399999991</li>
         <li>0.0399999991</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>2</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.099999994</li>
+        <li>0.299999982</li>
+        <li>0.199999988</li>
+        <li>0.349999994</li>
+        <li>0.25</li>
+        <li>0.099999994</li>
+        <li>0.349999994</li>
+        <li>1.5</li>
+        <li>0.049999997</li>
+        <li>0.099999994</li>
+        <li>0.140000001</li>
+        <li>1</li>
+        <li>0.699999988</li>
+        <li>0.299999982</li>
+        <li>0.299999982</li>
+        <li>0.5</li>
+        <li>0.75</li>
+        <li>0.599999964</li>
+        <li>0.599999964</li>
+        <li>0.399999976</li>
+        <li>0.299999982</li>
+        <li>0.399999976</li>
+        <li>0.399999976</li>
+        <li>1.79999995</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.049999997</li>
+        <li>0.399999976</li>
+        <li>0.699999988</li>
+        <li>0.599999964</li>
+        <li>5</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>250</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>1</li>
+        <li>0.75</li>
+        <li>0.399999976</li>
+        <li>0.0399999991</li>
+        <li>0.849999964</li>
         <li>0.799999952</li>
+        <li>0.099999994</li>
+        <li>14</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1.5</li>
+        <li>3</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>7.39999962</li>
+        <li>1.5999999</li>
+        <li>1.19999993</li>
+        <li>0.799999952</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.299999982</li>
+        <li>0.5</li>
+        <li>1</li>
         <li>1.29999995</li>
         <li>1.29999995</li>
         <li>1.29999995</li>
@@ -451,7 +1077,17 @@
         <li>1</li>
         <li>0.799999952</li>
         <li>0.799999952</li>
+        <li>2</li>
+        <li>0.5</li>
+        <li>1</li>
+        <li>2.70000005</li>
+        <li>1</li>
+        <li>2</li>
         <li>3.5999999</li>
+        <li>0.049999997</li>
+        <li>0.5</li>
+        <li>0.049999997</li>
+        <li>0</li>
       </values>
     </incidentsOccurence>
     <incidentsOccurenceForReset>
@@ -526,6 +1162,82 @@
         <li>Eclipse</li>
         <li>SolarFlare</li>
         <li>Aurora</li>
+        <li>LE_GauranlenBloom</li>
+        <li>LE_VegetativeSpurt</li>
+        <li>LE_DielectricResonance</li>
+        <li>LE_PsychicCalm</li>
+        <li>LE_MagneticMiracle</li>
+        <li>LE_FeralNeurotoxin</li>
+        <li>LE_InfrasonicTremor</li>
+        <li>LE_DissipationEMP</li>
+        <li>LE_SubspaceNoise</li>
+        <li>LE_MechanoidOverclock</li>
+        <li>LE_MechanoidThrottling</li>
+        <li>LE_MechaniteCloud</li>
+        <li>LE_PsychicDeadzone</li>
+        <li>LE_PsychicEcho</li>
+        <li>LE_DimensionalJitter</li>
+        <li>LE_EmberFallout</li>
+        <li>LE_SubatomicTurbulence</li>
+        <li>LE_DrySpell</li>
+        <li>LE_DielectricInterference</li>
+        <li>LE_PsychicAggression</li>
+        <li>LE_MagneticDisruption</li>
+        <li>LE_AnimaBloom</li>
+        <li>LE_BlackMarket</li>
+        <li>LE_Gift</li>
+        <li>LE_MassInspiration</li>
+        <li>LE_NutrientRain</li>
+        <li>LE_RebelPlanExposed</li>
+        <li>LE_ResearchBreakthrough</li>
+        <li>LE_SilverShower</li>
+        <li>LE_SuddenEpiphany</li>
+        <li>LE_PowerTrip</li>
+        <li>LE_PredatorPasses</li>
+        <li>LE_WashedUpFlotsam</li>
+        <li>LE_CargoPodsWastepack</li>
+        <li>LE_FrayedWires</li>
+        <li>LE_MedicineSpoiled</li>
+        <li>LE_MigratingForests</li>
+        <li>LE_PowerDrain</li>
+        <li>LE_RatInfestation</li>
+        <li>LE_ResearchSetback</li>
+        <li>LE_ArchotechPsychosis</li>
+        <li>LE_FireSupportBase</li>
+        <li>LE_ForwardOperatingBase</li>
+        <li>LE_RiseTrees</li>
+        <li>LE_RaidEnemy_SanguophageHunter</li>
+        <li>LE_ShipCrash</li>
+        <li>LE_InterdictionPoint</li>
+        <li>LE_Mimic</li>
+        <li>LE_TurretMalfunction</li>
+        <li>LE_ForceWeather_Clear</li>
+        <li>LE_ForceWeather_Fog</li>
+        <li>LE_ForceWeather_Rain</li>
+        <li>LE_ForceWeather_SnowGentle</li>
+        <li>LE_ForceWeather_Windy</li>
+        <li>LE_ForceWeather_Overcast</li>
+        <li>LE_ForceWeather_DryThunderstorm</li>
+        <li>LE_ForceWeather_RainyThunderstorm</li>
+        <li>LE_ForceWeather_FoggyRain</li>
+        <li>LE_ForceWeather_SnowHard</li>
+        <li>LE_ForceWeather_Sandstorm</li>
+        <li>LE_ForceWeather_BlindFog</li>
+        <li>LE_ForceWeather_Blizzard</li>
+        <li>LE_ForceWeather_TorrentialRain</li>
+        <li>LE_ForceWeather_ToxRain</li>
+        <li>LE_AtmosphericAphrodisiac</li>
+        <li>LE_AtmosphericExcitant</li>
+        <li>LE_AtmosphericHallucinogen</li>
+        <li>LE_GravityHigh</li>
+        <li>LE_GravityLow</li>
+        <li>LE_NutrientSurge</li>
+        <li>LE_ArtisticRenaissance</li>
+        <li>LE_EconomicDepression</li>
+        <li>LE_FavorableReputation</li>
+        <li>LE_SupplyChainShortage</li>
+        <li>LE_BiomeExpansion</li>
+        <li>LE_ScandalousInsult</li>
         <li>VolcanicAsh</li>
         <li>LavaEmergence</li>
         <li>SeasonalFlooding</li>
@@ -555,7 +1267,80 @@
         <li>VEE_PsychicRain</li>
         <li>VEE_LongNight</li>
         <li>VEE_PsychicBloom</li>
+        <li>SrFactionWar</li>
+        <li>SrFactionWarShellingSiteGenerate</li>
+        <li>SrFactionWarContentionSiteGenerate</li>
+        <li>SrFactionWarTempCampSiteGenerate</li>
+        <li>TWRL_Incident_RainbowSpectrum</li>
+        <li>AA_Incident_Aerofleets</li>
+        <li>AA_IncidentStalkingArcticLion</li>
+        <li>AA_IncidentBlizzariskClutchMother</li>
+        <li>AA_IncidentDunealiskClutchMother</li>
+        <li>AA_IncidentFeraliskClutchMother</li>
+        <li>AA_IncidentAnimaliskEnters</li>
+        <li>AA_IncidentSummitCrab</li>
+        <li>AA_CactipineDropPod</li>
+        <li>AA_Incident_Gallatross</li>
+        <li>AA_BehemothPasses</li>
+        <li>AA_Incident_SkyMeteorite</li>
+        <li>AA_Incident_Bumbledrones</li>
+        <li>AA_Incident_BlackHive</li>
+        <li>AA_MimeWandererJoinQuest</li>
+        <li>AA_IncidentFungalHusk</li>
+        <li>AB_AcidRain</li>
+        <li>LichAttack</li>
+        <li>DA_GoldiloxPasses</li>
+        <li>DA_HibernatingTroll</li>
+        <li>DA_MigratingRockTroll</li>
+        <li>DA_TrollOutbreak_Incident</li>
+        <li>DA_TrollBurrow_Incident</li>
+        <li>DA_SnaptoadSpawn</li>
+        <li>DA_SnaptoadFrogletSpawn</li>
+        <li>DA_IroncasketBeetleSpawn</li>
+        <li>DA_LeviathanSpawn</li>
+        <li>DA_LeviathanSpawnNest</li>
+        <li>DA_SilveryMoleSpawn</li>
+        <li>DireRaidEnemy</li>
+        <li>EE_SelfTameCustom</li>
+        <li>EE_SmallHerdMigration</li>
+        <li>BGM_WandererJoins_Sovereign</li>
+        <li>Hotspring_HotspringJoiner</li>
+        <li>AmbrosiaAnimalsLGE</li>
+        <li>NewSettlementLGE</li>
+        <li>MassCasualtyEvent</li>
+        <li>VisitorGroupSpacerCruise</li>
+        <li>VisitorGroupSpacerLuxury</li>
+        <li>HappyGuestJoins</li>
+        <li>CBC_Incident</li>
+        <li>DankPyon_DaerPasses</li>
+        <li>DankPyon_LindwurmPasses</li>
+        <li>DankPyon_GriffonPasses</li>
+        <li>DankPyon_TrollPasses</li>
+        <li>DankPyon_GolemImpactor</li>
+        <li>DankPyon_Mineshaftfestation</li>
+        <li>MA_DunbearAwakens</li>
+        <li>MA_PlastemmothMigration</li>
+        <li>MA_SimbakubHunt</li>
+        <li>MA_StructureEmergesIncident</li>
         <li>RG_DevilDusts</li>
+        <li>RoyalThrumboPass</li>
+        <li>Mifune_RaidFriendly</li>
+        <li>USH_ShortCircuit</li>
+        <li>USH_OverclockIncident</li>
+        <li>USH_PerplexIncident</li>
+        <li>USH_BlackBoxDrop</li>
+        <li>AEXP_ExtintAnimalsPasses</li>
+        <li>VAEWaste_WasteAnimalsWanderIn</li>
+        <li>VFED_PropagandaDrop</li>
+        <li>VFED_Raid_Absolver</li>
+        <li>VFEI_InfestedChunkCrash</li>
+        <li>VFEI_InfestedPartCrash</li>
+        <li>VFEI_InfestedModuleCrash</li>
+        <li>VFEI_LargeInfestation</li>
+        <li>VFEI_BurrowSiege</li>
+        <li>VFEM_PillageRaid</li>
+        <li>ProtectionFee</li>
+        <li>ProtectionFeeLTS</li>
         <li>VGE_SpaceSolarFlare</li>
         <li>VGE_GravitationalAnomaly</li>
         <li>VGE_Comet</li>
@@ -565,7 +1350,17 @@
         <li>VGE_DustCloud</li>
         <li>VGE_ToxicDustCloud</li>
         <li>VGE_EscapePodCrash</li>
+        <li>VME_JunkChunkDrop</li>
+        <li>VEE_Alphabeavers</li>
+        <li>VEE_MigratoryHerds</li>
+        <li>VEE_Infestation</li>
+        <li>VEE_TornadoAlley</li>
+        <li>VEE_FertileRains</li>
         <li>VEE_Aurora</li>
+        <li>VPE_EltexMeteorite</li>
+        <li>VRE_FungoidShipPartCrash</li>
+        <li>VRE_ChestburstWandererJoinQuest</li>
+        <li>LE_UnexpectedMineralSeams</li>
       </keys>
       <values>
         <li>1</li>
@@ -638,6 +1433,82 @@
         <li>1.5</li>
         <li>1.29999995</li>
         <li>1.20000005</li>
+        <li>0.119999997</li>
+        <li>0.400000006</li>
+        <li>0.649999976</li>
+        <li>1</li>
+        <li>0.400000006</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.119999997</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>0.0799999982</li>
+        <li>0.119999997</li>
+        <li>0.300000012</li>
+        <li>0.119999997</li>
+        <li>0.300000012</li>
+        <li>1</li>
+        <li>0.400000006</li>
+        <li>0.119999997</li>
+        <li>1</li>
+        <li>0.400000006</li>
+        <li>0.400000006</li>
+        <li>1</li>
+        <li>0.400000006</li>
+        <li>0.400000006</li>
+        <li>0.400000006</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.400000006</li>
+        <li>0.400000006</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.119999997</li>
+        <li>0.300000012</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.0399999991</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1.29999995</li>
+        <li>1.29999995</li>
+        <li>1.29999995</li>
+        <li>1</li>
+        <li>0.400000006</li>
+        <li>1</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.119999997</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.0799999982</li>
+        <li>0.75</li>
+        <li>0.600000024</li>
+        <li>0.75</li>
+        <li>0.649999976</li>
+        <li>0.649999976</li>
+        <li>0.100000001</li>
+        <li>0.75</li>
+        <li>0.600000024</li>
+        <li>0.75</li>
+        <li>0.75</li>
+        <li>0.119999997</li>
+        <li>0.600000024</li>
         <li>1</li>
         <li>0.5</li>
         <li>3</li>
@@ -667,7 +1538,80 @@
         <li>0.0399999991</li>
         <li>0.0399999991</li>
         <li>0.0399999991</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>2</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.5</li>
+        <li>0.100000001</li>
+        <li>0.300000012</li>
+        <li>0.200000003</li>
+        <li>0.349999994</li>
+        <li>0.25</li>
+        <li>0.100000001</li>
+        <li>0.349999994</li>
+        <li>1.5</li>
+        <li>0.0500000007</li>
+        <li>0.100000001</li>
+        <li>0.140000001</li>
+        <li>1</li>
+        <li>0.699999988</li>
+        <li>0.300000012</li>
+        <li>0.300000012</li>
+        <li>0.5</li>
+        <li>0.75</li>
+        <li>0.600000024</li>
+        <li>0.600000024</li>
+        <li>0.400000006</li>
+        <li>0.300000012</li>
+        <li>0.400000006</li>
+        <li>0.400000006</li>
+        <li>1.79999995</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.0500000007</li>
+        <li>0.400000006</li>
+        <li>0.699999988</li>
+        <li>0.600000024</li>
+        <li>5</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1</li>
+        <li>250</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>1</li>
+        <li>0.75</li>
+        <li>0.400000006</li>
+        <li>0.0399999991</li>
+        <li>0.850000024</li>
         <li>0.800000012</li>
+        <li>0.100000001</li>
+        <li>14</li>
+        <li>1</li>
+        <li>1</li>
+        <li>1.5</li>
+        <li>3</li>
+        <li>0.699999988</li>
+        <li>0.699999988</li>
+        <li>0.5</li>
+        <li>7.4000001</li>
+        <li>1.60000002</li>
+        <li>1.20000005</li>
+        <li>0.800000012</li>
+        <li>1</li>
+        <li>1</li>
+        <li>0.300000012</li>
+        <li>0.5</li>
+        <li>1</li>
         <li>1.29999995</li>
         <li>1.29999995</li>
         <li>1.29999995</li>
@@ -677,7 +1621,17 @@
         <li>1</li>
         <li>0.800000012</li>
         <li>0.800000012</li>
+        <li>2</li>
+        <li>0.5</li>
+        <li>1</li>
+        <li>2.70000005</li>
+        <li>1</li>
+        <li>2</li>
         <li>3.5999999</li>
+        <li>0.0500000007</li>
+        <li>0.5</li>
+        <li>0.0500000007</li>
+        <li>0.00100000005</li>
       </values>
     </incidentsOccurenceForReset>
   </ModSettings>

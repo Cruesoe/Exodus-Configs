@@ -1,13 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.MainBar.UIRethemedMainBarSettings">
     <groupsOnHover>True</groupsOnHover>
     <hoverToEdges>True</hoverToEdges>
     <cornerPanels />
-    <barItems>Date, Temperature, PlaySettings, Wind</barItems>
+    <barItems>Date, PlaySettings, Wind</barItems>
     <barItemsVersion>1</barItemsVersion>
     <readoutIcons>True</readoutIcons>
     <hiddenMenuEntries />
+    <shownMenuEntries>
+      <li>UIRethemedSaves_SaveAndQuitToOS</li>
+    </shownMenuEntries>
     <layout>
       <nodes>
         <li>
@@ -39,6 +42,10 @@
           <children />
         </li>
         <li>
+          <key>UIRethemedPlants_Harvests</key>
+          <children />
+        </li>
+        <li>
           <key>Mechs</key>
           <children />
         </li>
@@ -59,10 +66,6 @@
           <children />
         </li>
         <li>
-          <key>Ideos</key>
-          <children />
-        </li>
-        <li>
           <key>Group_6</key>
           <kind>Group</kind>
           <children>
@@ -71,7 +74,7 @@
               <children />
             </li>
             <li>
-              <key>RitualControl_Rituals</key>
+              <key>ColonyHistory_Chronicle</key>
               <children />
             </li>
             <li>
@@ -87,7 +90,11 @@
               <children />
             </li>
             <li>
-              <key>ColonyHistory_Chronicle</key>
+              <key>RitualControl_Rituals</key>
+              <children />
+            </li>
+            <li>
+              <key>UIRethemedNotifications_Calendar</key>
               <children />
             </li>
           </children>
@@ -108,45 +115,51 @@
               <key>Factions</key>
               <children />
             </li>
+            <li>
+              <key>Ideos</key>
+              <children />
+            </li>
           </children>
         </li>
         <li>
-          <key>Group_1</key>
-          <kind>Group</kind>
-          <children>
-            <li>
-              <key>UIRethemedNotifications_Calendar</key>
-              <children />
-            </li>
-            <li>
-              <key>Guests</key>
-              <children />
-            </li>
-            <li>
-              <key>Patients</key>
-              <children />
-            </li>
-            <li>
-              <key>VFEE_Royalty</key>
-              <children />
-            </li>
-            <li>
-              <key>AutoRituals</key>
-              <children />
-            </li>
-            <li>
-              <key>InMemoriam</key>
-              <children />
-            </li>
-            <li>
-              <key>FoodPriority</key>
-              <children />
-            </li>
-            <li>
-              <key>Rimblings_VoiceEditor</key>
-              <children />
-            </li>
-          </children>
+          <key>Guests</key>
+          <children />
+        </li>
+        <li>
+          <key>Patients</key>
+          <children />
+        </li>
+        <li>
+          <key>VFEE_Royalty</key>
+          <children />
+        </li>
+        <li>
+          <key>AutoRituals</key>
+          <children />
+        </li>
+        <li>
+          <key>InMemoriam</key>
+          <children />
+        </li>
+        <li>
+          <key>FoodPriority</key>
+          <children />
+        </li>
+        <li>
+          <key>Rimblings_VoiceEditor</key>
+          <children />
+        </li>
+        <li>
+          <key>RimTalkDebug</key>
+          <children />
+        </li>
+        <li>
+          <key>NLFaceSelectTab</key>
+          <children />
+        </li>
+        <li>
+          <key>RocketWindow</key>
+          <children />
         </li>
         <li>
           <key>UIRethemedMainBar_Search</key>
@@ -157,16 +170,15 @@
     </layout>
     <hiddenButtons>
       <li>UIRethemedMainBar_Search</li>
-      <li>Rimblings_VoiceEditor</li>
+      <li>RocketWindow</li>
+      <li>NLFaceSelectTab</li>
     </hiddenButtons>
     <buttonNames>
       <keys>
-        <li>Group_1</li>
         <li>Group_5</li>
         <li>Group_6</li>
       </keys>
       <values>
-        <li>Tools</li>
         <li>New group</li>
         <li>New group</li>
       </values>
@@ -185,7 +197,7 @@
         <li>UIRethemedRelationships/MainButtons/users-three</li>
         <li>UIRethemedCore/Phosphor/table</li>
         <li>UIRethemedCore/Phosphor/table</li>
-        <li>UIRethemedCore/Phosphor/book-open</li>
+        <li>UI/Buttons/MainButtons/IconHistory</li>
         <li>UIRethemedCore/Phosphor/hands-praying</li>
       </values>
     </buttonIcons>
@@ -196,18 +208,14 @@
     <buttonStyles>
       <keys>
         <li>Group_5</li>
-        <li>Group_1</li>
         <li>Group_6</li>
       </keys>
       <values>
         <li>Icons</li>
         <li>Icons</li>
-        <li>Icons</li>
       </values>
     </buttonStyles>
-    <barHeight>40</barHeight>
     <roundedButtons>False</roundedButtons>
-    <buttonPadding>2</buttonPadding>
     <fillBar>True</fillBar>
     <openSettings>
       <li>Style</li>
