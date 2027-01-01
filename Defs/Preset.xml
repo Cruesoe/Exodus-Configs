@@ -3,6 +3,6 @@
   <ModlistConfigurator.ModlistPresetDef>
     <defName>ExodusConfigs</defName>
     <presetLabel>Exodus Configs</presetLabel>
-    <version>270101</version>
+    <version>270101.1</version>
   </ModlistConfigurator.ModlistPresetDef>
 </Defs>
