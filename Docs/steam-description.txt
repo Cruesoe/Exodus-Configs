@@ -1,10 +1,13 @@
 [b]Cruesoe's mod settings preset for the Exodus pack.[/b]
 
-Applies the settings Exodus is played with to the mods in the pack.
+Sets up UI Rethemed's main bar for the Exodus pack, turns off Ascension's eras, keeps beds assigned while colonists are away on caravans, and turns on a set of FrozenSnowFox Tweaks. Every other setting is left to you.
 
 [h2]Features[/h2]
 [list]
-[*]Sets preferred settings in the Exodus mods it finds installed, about 75 of them.
+[*]Sets up UI Rethemed's main bar: its buttons, groups and icons.
+[*]Turns off Ascension's eras, so all research is open from the start.
+[*]Keeps beds assigned while colonists are away on caravans, through Use Bedrolls.
+[*]Turns on these FrozenSnowFox Tweaks: outdoor filth that washes away in rain and fades within 15 days, hay from cut grass, fresh meals eaten before survival meals and pemmican, new storage that allows nothing until you choose, masks worn with hats, neater crop rows, regular traders and visitors with Randy, more materials as quest rewards, less cleaning in the middle of other jobs, old age starting at 70 with Time Kills, and conversion rituals that go well more often.
 [*]Applies the preset the first time you launch with it, through [b]Auto Mod Config (Continued)[/b], which it requires.
 [*]Later updates merge into your settings without overwriting changes you made yourself.
 [*]To go back to the preset, use [b]Reset to Preset[/b] in Auto Mod Config's mod options.

@@ -1,7 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
   <ModSettings Class="UIRethemed.MainBar.UIRethemedMainBarSettings">
     <groupsOnHover>True</groupsOnHover>
+    <menuOnHover>False</menuOnHover>
     <hoverToEdges>True</hoverToEdges>
     <cornerPanels />
     <barItems>Date, PlaySettings, Wind</barItems>
@@ -217,13 +218,5 @@
     </buttonStyles>
     <roundedButtons>False</roundedButtons>
     <fillBar>True</fillBar>
-    <openSettings>
-      <li>Style</li>
-      <li>Readouts</li>
-      <li>Bar</li>
-      <li>Buttons</li>
-    </openSettings>
-    <searchFavourites />
-    <searchFolded />
   </ModSettings>
 </SettingsBlock>

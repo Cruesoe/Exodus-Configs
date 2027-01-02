@@ -7,7 +7,7 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.exodusconfigs</packageId>
-  <description>Cruesoe's mod settings preset for the Exodus pack. Applies preferred settings to the mods in Exodus.</description>
+  <description>Cruesoe's mod settings preset for the Exodus pack. Sets up UI Rethemed's main bar for the Exodus pack, turns off Ascension's eras, keeps beds assigned while colonists are away on caravans, and turns on a set of FrozenSnowFox Tweaks. Every other setting is left to you.</description>
   <modDependencies>
     <li>
       <packageId>Garethp.ModlistConfigurator</packageId>
