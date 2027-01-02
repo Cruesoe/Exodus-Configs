@@ -1,6 +1,6 @@
 # Exodus: Configs
 
-Cruesoe's mod settings preset for the Exodus pack. Through Auto Mod Config, it sets up UI Rethemed's main bar for the Exodus pack, and turns off Ascension's eras. Every other setting is left to you.
+Cruesoe's mod settings preset for the Exodus pack. Through Auto Mod Config, it sets up UI Rethemed's main bar for the Exodus pack, turns off Ascension's eras, and keeps beds assigned while colonists are away on caravans. Every other setting is left to you.
 
 ## Discord
 
