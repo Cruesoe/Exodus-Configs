@@ -217,13 +217,5 @@
     </buttonStyles>
     <roundedButtons>False</roundedButtons>
     <fillBar>True</fillBar>
-    <openSettings>
-      <li>Style</li>
-      <li>Readouts</li>
-      <li>Bar</li>
-      <li>Buttons</li>
-    </openSettings>
-    <searchFavourites />
-    <searchFolded />
   </ModSettings>
 </SettingsBlock>
