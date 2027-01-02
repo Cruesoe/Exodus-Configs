@@ -1,10 +1,11 @@
 [b]Cruesoe's mod settings preset for the Exodus pack.[/b]
 
-Applies the settings Exodus is played with to the mods in the pack.
+Sets up UI Rethemed's main bar for the Exodus pack, and turns off Ascension's eras. Every other setting is left to you.
 
 [h2]Features[/h2]
 [list]
-[*]Sets preferred settings in the Exodus mods it finds installed, about 15 of them.
+[*]Sets up UI Rethemed's main bar: its buttons, groups and icons.
+[*]Turns off Ascension's eras, so all research is open from the start.
 [*]Applies the preset the first time you launch with it, through [b]Auto Mod Config (Continued)[/b], which it requires.
 [*]Later updates merge into your settings without overwriting changes you made yourself.
 [*]To go back to the preset, use [b]Reset to Preset[/b] in Auto Mod Config's mod options.
